@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <!-- Sayfa kendi adresi dışında hiçbir yere veri gönderemez (MediaPipe'ın ölçüm kaydı dahil). -->
+    <meta http-equiv="Content-Security-Policy" content="connect-src 'self' data: blob: ws:" />
+    <meta name="theme-color" content="#141A33" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Poziq" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <link rel="apple-touch-icon" href="%WEB_ROOT%/icon-180.png" />
+    <link rel="manifest" href="%WEB_ROOT%/manifest.json" />
+    <title>Poziq</title>
+    <style>
+      html, body { height: 100%; background: #141A33; overscroll-behavior: none; }
+      body { overflow: hidden; margin: 0; -webkit-tap-highlight-color: transparent; }
+      #root { display: flex; height: 100%; flex: 1; }
+      :focus-visible { outline: 3px solid #FFC45C; outline-offset: 2px; }
+      @media (prefers-reduced-motion: reduce) { * { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; } }
+    </style>
+  <link rel="icon" href="/poziq/favicon.ico"/></head>
+  <body>
+    <noscript>Poziq için JavaScript gerekli.</noscript>
+    <div id="root"></div>
+  <script src="/poziq/_expo/static/js/web/__expo-metro-runtime-a75cbb0a3bb0b930e7b6db73a09a7b53.js" defer></script><script src="/poziq/_expo/static/js/web/__common-d949bd3c94d2d1cf3fbff04da849bd2b.js" defer></script><script src="/poziq/_expo/static/js/web/entry-fe71ea9517048ec04e3fc013045b4bd0.js" defer></script>
+</body>
+</html>
